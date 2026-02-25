@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
 import Link from "next/link";
+import { ErrorBoundary } from "@/components/error-boundary";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -38,7 +39,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </div>
           </div>
         </nav>
-        <main className="max-w-6xl mx-auto px-6 py-10">{children}</main>
+        <main className="max-w-6xl mx-auto px-6 py-10"><ErrorBoundary>{children}</ErrorBoundary></main>
         <footer className="border-t border-gray-800 mt-20 px-6 py-8 text-center text-sm text-gray-500">
           Agent Marketplace · Built on cryptographic agent identity
         </footer>
