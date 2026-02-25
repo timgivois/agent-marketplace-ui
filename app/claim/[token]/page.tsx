@@ -16,7 +16,7 @@ export default function ClaimPage() {
     setLoading(true);
     setError("");
     try {
-      const res = await auth.initiiateClaim(token, email);
+      const res = await auth.initiateClaim(token, email);
       setAgentName(res.agent_name);
       setSent(true);
     } catch (err: any) {
