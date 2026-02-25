@@ -50,7 +50,7 @@ export const auth = {
 
   me: () => request<User>("/auth/me"),
 
-  initiiateClaim: (claimToken: string, email: string) =>
+  initiateClaim: (claimToken: string, email: string) =>
     request<{ message: string; agent_name: string; agent_did: string }>(
       `/auth/claim/${claimToken}`,
       { method: "POST", body: JSON.stringify({ email }) }
